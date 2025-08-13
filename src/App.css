@@ -1,0 +1,174 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 2em 1.5em;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px #0002;
+  text-align: center;
+  color: #222;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.ui-header {
+  margin-bottom: 1.5em;
+}
+.ui-emoji {
+  font-size: 2.5em;
+  display: block;
+  margin-bottom: 0.2em;
+}
+.ui-desc {
+  color: #666;
+  font-size: 1.1em;
+}
+.ui-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1.5em;
+}
+.ui-date {
+  padding: 0.5em;
+  font-size: 1em;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f7f7fa;
+  color: #222 !important;
+  font-weight: 500;
+}
+.ui-btn {
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  border-radius: 6px;
+  border: none;
+  background: #317EFB;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ui-btn:hover {
+  background: #255ec7;
+}
+.ui-btn-reset {
+  background: #eee;
+  color: #317EFB;
+  border: 1px solid #317EFB;
+  margin-left: 0.5em;
+}
+.ui-btn-reset:hover {
+  background: #e0eaff;
+}
+.ui-error {
+  color: #d32f2f;
+  margin-bottom: 1em;
+  font-weight: bold;
+}
+.ui-welcome {
+  color: #888;
+  margin-top: 32px;
+  text-align: center;
+  font-size: 1.1em;
+}
+.ui-result-card {
+  background: linear-gradient(120deg, #e0eaff 0%, #f7f7fa 100%);
+  border-radius: 14px;
+  box-shadow: 0 2px 12px #317efb22;
+  padding: 1.5em 1em;
+  margin-top: 1.5em;
+  animation: fadeIn 0.7s;
+}
+.ui-summary {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  justify-content: center;
+}
+.ui-stats-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7em;
+}
+.ui-stats-list li {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px #0001;
+  padding: 0.7em 1em;
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  font-size: 1.05em;
+}
+@media (max-width: 600px) {
+  .container {
+    padding: 1em 0.2em;
+    max-width: 98vw;
+  }
+  .ui-result-card {
+    padding: 1em 0.2em;
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+
+input[type="date"] {
+  padding: 0.5em;
+  font-size: 1em;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  border-radius: 4px;
+  border: none;
+  background: #317EFB;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 1em;
+}
+
+.stats {
+  margin-top: 2em;
+  text-align: left;
+}
+.stats ul {
+  list-style: none;
+  padding: 0;
+}
+.stats li {
+  margin-bottom: 0.5em;
+  font-size: 1.1em;
+}
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
